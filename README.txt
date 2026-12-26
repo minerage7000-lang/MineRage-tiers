@@ -1,0 +1,3 @@
+SILENT TIERS
+Open index.html in a browser. For hosting, upload index.html to any static website host (e.g. GitHub Pages or Netlify).
+Search and click players for profiles. Manage players adds, edits and deletes local demo data. Browser localStorage changes are not shared with other visitors. For shared rankings, edit the initial array in index.html or connect a backend with authenticated admin access. The demo editor is not secure admin authentication. Minecraft avatars use mc-heads.net and need internet; fallback icons work offline. Sample points are illustrative; edited players use the score table in the script. Edit that table to match your rules.

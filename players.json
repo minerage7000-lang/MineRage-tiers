@@ -102,10 +102,20 @@
     ]
   },
   {
-    "name": "TbotUser_Xeno",
+    "name": "TBOTUSER_XENO",
     "region": "AS",
     "title": "Combat Novice",
     "points": 2,
     "tiers": [
       "LT5",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
     ]
+  }
+]

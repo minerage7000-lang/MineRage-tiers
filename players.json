@@ -1,0 +1,104 @@
+[
+  {
+    "name": "coldified",
+    "region": "EU",
+    "title": "Combat Master",
+    "points": 326,
+    "tiers": [
+      "LT3",
+      "HT1",
+      "LT1",
+      "LT2",
+      "HT1",
+      "LT1",
+      "LT1",
+      "LT1",
+      ""
+    ]
+  },
+  {
+    "name": "Swight",
+    "region": "NA",
+    "title": "Combat Master",
+    "points": 290,
+    "tiers": [
+      "LT2",
+      "HT1",
+      "LT2",
+      "HT2",
+      "HT1",
+      "LT2",
+      "HT1",
+      "LT2",
+      ""
+    ]
+  },
+  {
+    "name": "janekv",
+    "region": "EU",
+    "title": "Combat Master",
+    "points": 260,
+    "tiers": [
+      "HT4",
+      "LT2",
+      "HT1",
+      "HT1",
+      "HT1",
+      "HT2",
+      "LT2",
+      "LT3",
+      ""
+    ]
+  },
+  {
+    "name": "Kylaz",
+    "region": "NA",
+    "title": "Combat Ace",
+    "points": 236,
+    "tiers": [
+      "LT3",
+      "LT3",
+      "HT1",
+      "HT1",
+      "LT2",
+      "HT1",
+      "LT2",
+      "LT2",
+      ""
+    ]
+  },
+  {
+    "name": "SilentPvP",
+    "region": "AS",
+    "title": "Combat Ace",
+    "points": 210,
+    "tiers": [
+      "HT2",
+      "LT2",
+      "HT3",
+      "LT3",
+      "HT2",
+      "LT2",
+      "LT3",
+      "LT3",
+      ""
+    ]
+  },
+  {
+    "name": "XenoQT_",
+    "region": "AS",
+    "title": "Combat Specialist",
+    "points": 185,
+    "tiers": [
+      "LT2",
+      "HT3",
+      "LT3",
+      "LT3",
+      "HT3",
+      "LT3",
+      "LT3",
+      "LT4",
+      ""
+    ]
+  }
+]

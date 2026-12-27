@@ -100,5 +100,12 @@
       "LT4",
       ""
     ]
-  }
-]
+  },
+  {
+    "name": "TbotUser_Xeno",
+    "region": "AS",
+    "title": "Combat Novice",
+    "points": 2,
+    "tiers": [
+      "LT5",
+    ]
